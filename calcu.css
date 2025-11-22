@@ -1,0 +1,92 @@
+body{
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+}
+
+.main-div{
+     width : 25rem;
+     height: 30rem;
+     border: 0.2rem solid rgb(233, 83, 153);
+     background-color: rgb(5, 5, 5);
+     margin-left: 34.3%;
+      border-radius: 0.5rem;
+}
+
+.div1{
+    width:22rem;
+    height: 10rem;
+     border: 0.2rem solid rgb(238, 25, 142);
+     margin: 0.8rem 0.3rem 0.3rem 1.3rem ;
+     background-color: white;
+     color: rgb(12, 11, 11);
+      border-radius: 0.5rem;
+       
+}
+
+.div1b{
+    height: 3.5rem;
+    text-align: left;
+     font-size: x-large;
+    font-weight: bold;
+     
+}
+.colorchange{
+    background-color: rgb(235, 11, 97)!important;
+}
+
+
+.div1s{
+    margin-right: 0.5rem;
+    text-align:right;
+     font-size: x-large;
+    font-weight: bold;
+}
+
+.div2{
+     width:23.4rem;
+     height: 18.3rem;
+     border: 0.2rem solid black;
+     margin: 0.3rem 0.3rem 0.3rem 0.57rem ;
+     display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+.div2 div{
+    width:5.2rem;
+    height: 4rem;
+    border: 0.2rem solid rgb(226, 17, 97);
+    margin: 0.1rem  0.1rem  0.1rem  0.16rem ;
+    background-color: white;
+    border-radius: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+
+@media(max-width : 600px) {
+        .main-div{
+               width : 17rem; height: 26rem; margin-left: 1rem;
+            }
+            .div1{ 
+                width:14rem; height: 8rem; display: flex; flex-wrap: wrap; margin-left: 0.4rem; margin: 1rem 0 0 1.2rem;
+            }
+            .div1b{ width: 14rem; height: 5rem;  display: flex; font-size: small}
+
+            .div1s{ font-size: small; width: 14rem; }
+
+            .div2{  width:14rem; height:15em; display: flex; flex-wrap: wrap;margin-left: 1.3rem; }
+        
+            .div2 div{
+                  width:2.8rem; height: 2.5rem;  font-size: small;
+                 }
+            h1{
+                text-align: center;
+                font-size: small;
+            }
+    }
